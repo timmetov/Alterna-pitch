@@ -6,5 +6,5 @@ import react from "@vitejs/plugin-react";
 // If you deploy on Vercel/Netlify instead of GitHub Pages, set base back to "/".
 export default defineConfig({
   plugins: [react()],
-  base: "/alterna-pitch/",
+  base: "/Alterna-pitch/",
 });
